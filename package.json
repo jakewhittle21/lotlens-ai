@@ -1,0 +1,24 @@
+{
+  "name": "lotlens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "rm -rf .next",
+    "dev": "next dev",
+    "prebuild": "rm -rf .next",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "pdfjs-dist": "6.1.200",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.15",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.5.4"
+  }
+}
