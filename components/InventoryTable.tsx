@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Vehicle } from '@/types/vehicle';
 
 type SortBy = 'age' | 'cost' | 'mileage';
@@ -67,7 +68,11 @@ export function InventoryTable({ inventory, sortBy = 'age', sortDirection = 'des
           <tbody>
             {inventory.map((vehicle) => (
               <tr key={`${vehicle.stockNumber}-${vehicle.vin}`}>
-                <td>{vehicle.stockNumber}</td>
+                <td>
+                  <Link href={`/inventory/${vehicle.stockNumber}`} style={{ color: 'var(--accent)', fontWeight: 600 }}>
+                    {vehicle.stockNumber}
+                  </Link>
+                </td>
                 <td>{vehicle.year}</td>
                 <td>{vehicle.make}</td>
                 <td>{vehicle.model}</td>
